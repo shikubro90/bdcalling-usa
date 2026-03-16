@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #046bd2;
+  --primary-dark: #045cb4;
+  --accent: #32B0E5;
+  --heading: #1e293b;
+  --body: #334155;
+  --bg-light: #F0F5FA;
+  --border: #D1D5DB;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  body {
+    color: var(--body);
+    font-family: 'DM Sans', Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    overflow-x: hidden;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  img, svg {
+    max-width: 100%;
+    height: auto;
+  }
+
+  :where(h1, h2, h3, h4, h5) {
+    color: var(--heading);
+  }
+}
